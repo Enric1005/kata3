@@ -12,6 +12,14 @@ target/
 *.iws
 *.iml
 *.ipr
+out
+build
+*.class
+*.jar
+*.war
+*.zip
+*.exe
+*.tsv
 
 ### Eclipse ###
 .apt_generated
